@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 4160682718924090963}
   - component: {fileID: 8355274307515728293}
   - component: {fileID: 4049572129131345926}
+  - component: {fileID: -5701244413875721981}
   m_Layer: 0
   m_Name: Charger Enemy
   m_TagString: Enemy
@@ -260,3 +261,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   chargeSpeed: 6
   windUpInSeconds: 2
+--- !u!95 &-5701244413875721981
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5422928610113475374}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 93ee4a547331ac149a892f12981efd0e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
