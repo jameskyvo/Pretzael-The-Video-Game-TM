@@ -49,9 +49,8 @@ public class FireAtPlayer : MonoBehaviour
     {
         Vector3 screenBounds = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
         rb = GetComponent<Rigidbody2D>();
-
-        float screenWidth = transform.GetComponent<SpriteRenderer>().bounds.extents.x;
-        float objectHeight = transform.GetComponent<SpriteRenderer>().bounds.extents.y;
+        float screenWidth = transform.GetComponentInChildren<SpriteRenderer>().bounds.extents.x;
+        float objectHeight = transform.GetComponentInChildren<SpriteRenderer>().bounds.extents.y;
 
         outOfBounds = transform.position.x > screenBounds.x || transform.position.y > screenBounds.y || transform.position.x < -screenBounds.x || transform.position.y < -screenBounds.y;
 }

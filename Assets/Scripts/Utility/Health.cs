@@ -15,7 +15,7 @@ public class Health : MonoBehaviour
 
     void Start()
     {
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         defaultColor = spriteRenderer.color;
     }
 
